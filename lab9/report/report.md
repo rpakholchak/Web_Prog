@@ -153,7 +153,7 @@ Production-версія через локальний HTTP-сервер![alt tex
 
 Адреса застосунку:
 
-[Акустична варта — лабораторна робота №9](https://rpakholchak.github.io/Web_Prog/lab/lab9/dist/acoustic-watch/browser/)
+[Акустична варта — лабораторна робота №9](https://rpakholchak.github.io/Web_Prog/lab9/dist/acoustic-watch/browser/)
 
 Застосунок на GitHub Pages![alt text](image-6.png)
 
