@@ -1,0 +1,29 @@
+Local verification
+Node.js: 26.13.0
+npm: 11.20.0
+Express: 5.3.0
+Command: npm test
+Exit code: 0
+
+Passed HTTP checks:
+1. GET /: 200, expected API message
+2. GET /api/sensors: 200, IDs 1, 2, 3, 4, 5
+3. GET /api/sensors/1: 200, Sensor Centre, noiseLevel 72
+4. Unknown and invalid IDs: JSON 404 for 999, abc, 1.5, -1, 9007199254740993
+5. GET /api/sensors/active: IDs 1, 2, 4, 5
+6. GET /api/sensors/stats: total 5, active 4, inactive 1, average 66.4, min 58, max 76
+7. District filtering (case insensitive): IDs 2 and 5 for Sykhiv district
+8. Unknown district: 200, empty array
+9. Unknown route: JSON 404
+10. Malformed JSON body: JSON 400
+
+Node test summary (parent test plus 10 subtests):
+tests 11
+pass 11
+fail 0
+cancelled 0
+skipped 0
+todo 0
+
+Render deployment: not performed. Public URL verification: pending.
+No browser or hosting screenshots were fabricated.

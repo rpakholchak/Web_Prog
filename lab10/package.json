@@ -1,0 +1,19 @@
+{
+  "name": "acoustic-watch-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторна робота №10 — Пахолчак Ростислав, КН-41",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Пахолчак Ростислав",
+  "dependencies": {
+    "express": "5.3.0"
+  }
+}
