@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111b19">
+<meta name="description" content="Лабораторні роботи Пахолчака Ростислава з курсу Веб-програмування.">
+<title>Пахолчак Ростислав — звіти з веб-програмування</title>
+<style>
+:root{--paper:#f6f7fb;--ink:#18213b;--muted:#687089;--blue:#254fe5;--line:#dde2ee;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Segoe UI,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e69c16;outline-offset:5px}.shell{width:min(1200px,calc(100% - 64px));margin:auto}.nav{min-height:96px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:700}.monogram{display:grid;place-items:center;width:42px;height:42px;background:var(--blue);color:white;border-radius:13px;letter-spacing:-1px}.nav-right{display:flex;align-items:center;gap:26px;font-size:14px;color:var(--muted)}.group{border:1px solid var(--line);border-radius:30px;padding:8px 14px;color:var(--ink)}.hero{padding:72px 0 65px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:50px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--blue)}h1{font-size:clamp(44px,5.7vw,76px);line-height:1.05;letter-spacing:-3px;margin:22px 0}h1 span{color:var(--blue)}.intro{max-width:450px;font-size:17px;line-height:1.7;color:var(--muted)}.hero-link{display:inline-flex;align-items:center;gap:25px;margin-top:17px;font-weight:600;font-size:14px}.hero-link span{display:grid;place-items:center;background:var(--blue);color:#fff;width:34px;height:34px;border-radius:50%}.visual{position:relative;background:var(--blue);border-radius:28px;color:white;min-height:300px;padding:32px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(2deg);box-shadow:0 22px 55px #254fe51a}.visual:before,.visual:after{content:'';position:absolute;border:1px solid #ffffff30;border-radius:50%;width:340px;height:340px;right:-80px;top:-120px}.visual:after{width:240px;height:240px;right:-30px;top:-70px}.visual-top{font-family:Consolas,monospace;font-size:12px;letter-spacing:1px;position:relative;z-index:1}.code-mark{font-family:Consolas,monospace;font-weight:700;font-size:86px;line-height:1;text-align:center;letter-spacing:-10px;position:relative;z-index:1}.visual-bottom{display:flex;justify-content:space-between;align-items:end;font-size:13px;color:#dce5ff;position:relative;z-index:1}.visual-bottom strong{display:block;color:white;font-size:36px;font-weight:600;line-height:1.1}.catalog{padding-bottom:72px}.catalog-head{display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding:30px 0 24px}.catalog-title{display:flex;align-items:center;gap:12px}h2{font-size:24px;letter-spacing:-.8px;margin:0}.count{background:#e6ebfc;color:var(--blue);font-size:12px;font-weight:700;padding:6px 9px;border-radius:8px}.search{display:flex;align-items:center;gap:12px;background:white;border:1px solid var(--line);border-radius:12px;padding:12px 16px;width:300px;color:var(--muted)}.search svg{width:18px;height:18px;flex-shrink:0}.search input{width:100%;border:0;background:none;color:var(--ink);outline:none;font-size:14px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}.filter{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:24px;padding:9px 17px;cursor:pointer;font-size:13px;transition:background .2s,color .2s}.filter[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}.filter:hover{border-color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{display:flex;flex-direction:column;min-height:310px;background:white;border:1px solid var(--line);border-radius:18px;padding:25px;transition:transform .2s,box-shadow .2s,border-color .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #18213b09;border-color:#aab9ef}.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}.number{font-family:Consolas,monospace;color:var(--blue);font-size:14px;font-weight:700}.tag{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);background:var(--paper);padding:6px 9px;border-radius:6px}.card h3{font-size:20px;line-height:1.35;letter-spacing:-.5px;margin:0 0 12px;font-weight:650}.card p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 27px}.actions{display:flex;align-items:center;gap:18px;margin-top:auto;padding-top:18px;border-top:1px solid #edf0f6;font-size:12px;font-weight:600}.report{color:var(--blue);display:flex;align-items:center;gap:8px}.page{margin-left:auto;color:var(--muted)}.actions a:hover{text-decoration:underline;text-underline-offset:4px}.empty{padding:50px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:18px}.empty[hidden]{display:none}footer{border-top:1px solid var(--line);padding:25px 0 32px}.footer-inner{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px}.footer-inner strong{color:var(--ink);font-weight:600}::selection{background:#dbe3ff}@media(min-width:1000px){.card:last-child{grid-column:span 2}}@media(max-width:950px){.hero{gap:30px}.visual{min-height:280px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{letter-spacing:-2px}}@media(max-width:650px){.shell{width:calc(100% - 36px)}.nav{min-height:80px}.nav-right>a{display:none}.nav-right{gap:10px}.hero{grid-template-columns:1fr;padding:44px 0;gap:30px}h1{font-size:48px}.visual{min-height:220px;transform:none;padding:24px}.code-mark{font-size:65px}.visual-bottom strong{font-size:28px}.catalog-head{align-items:start;flex-direction:column}.search{width:100%}.grid{grid-template-columns:1fr}.card{min-height:280px}.footer-inner{flex-wrap:wrap}.intro{font-size:16px}.brand{font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Оновлене оформлення персонального портфоліо */
+:root{--paper:#101917;--ink:#edf4e9;--muted:#9aafa5;--blue:#c5f277;--line:#31443b;--white:#18251f}
+body{background:radial-gradient(ellipse at 85% 5%,#273e2d 0,transparent 42%),var(--paper)}
+.shell{width:min(1240px,calc(100% - 80px))}
+.nav{min-height:100px}.brand{letter-spacing:-.4px}.monogram{border-radius:50%;background:var(--blue);color:#142019;width:46px;height:46px}.group{background:#213228}
+.hero{padding:82px 0 76px;grid-template-columns:1.5fr 1fr;gap:65px}
+.eyebrow{font-size:11px;letter-spacing:1.7px}h1{font-size:clamp(44px,5.3vw,72px);line-height:1.08;letter-spacing:-3px}
+.intro{color:#adbbb1;max-width:510px}
+.hero-link{padding:10px 12px 10px 22px;border:1px solid var(--line);border-radius:40px;gap:30px}.hero-link span{background:var(--blue);color:#16221a}
+.visual{transform:none;border:1px solid #4b614a;background:linear-gradient(145deg,#2d4532,#1b2d23);border-radius:8px;min-height:325px;box-shadow:14px 14px 0 #c5f2770c;color:var(--blue)}
+.visual:before,.visual:after{border-color:#c5f27726;border-radius:0;transform:rotate(35deg);right:-110px;top:-100px}
+.visual-top{font-size:11px;color:#c1d0bf}.code-mark{font-size:92px;text-align:left;letter-spacing:-9px}.visual-bottom{color:#b2c5b6}.visual-bottom strong{color:var(--blue)}
+.catalog-head{padding-top:32px}.count{background:#2d4028;color:var(--blue);border-radius:4px}.search{background:#18251f;border-color:var(--line);border-radius:6px}
+.filter{border-radius:5px;padding:10px 19px}.filter[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#182318}.filter:hover{border-color:var(--blue)}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:linear-gradient(120deg,#1c2b23,#18241e);border:1px solid var(--line);border-radius:8px;min-height:270px;padding:28px;position:relative}
+.card:hover{border-color:#8cae66;box-shadow:0 12px 30px #0002;transform:translateY(-3px)}.card-top{margin-bottom:25px}.number{color:var(--blue);font-size:13px}.tag{background:#293a2f;color:#b5c8b8;border-radius:4px;font-size:10px}
+.card h3{font-size:22px;font-weight:600;max-width:450px}.card p{max-width:460px}.actions{border-top-color:var(--line);font-size:13px}.page{color:var(--ink)}.report{color:var(--blue)}
+.footer-inner{font-size:13px}footer{padding:28px 0 34px}::selection{background:#c5f277;color:#101917}
+@media(min-width:1000px){.card:last-child{grid-column:auto}}
+@media(max-width:950px){.hero{gap:30px;grid-template-columns:1.2fr 1fr}.visual{padding:24px}.shell{width:calc(100% - 48px)}}
+@media(max-width:700px){.shell{width:calc(100% - 32px)}.hero{grid-template-columns:1fr;padding:45px 0}.grid{grid-template-columns:1fr}h1{font-size:46px;letter-spacing:-2px}.visual{min-height:250px}.code-mark{font-size:76px}.catalog-head{flex-direction:column;align-items:stretch}.search{width:100%}.brand{font-size:13px}.nav-right{gap:8px}.eyebrow{line-height:1.7;letter-spacing:1px}.card{padding:23px}.visual-bottom{gap:16px}}
+
+</style>
+</head>
+<body id="top">
+<div class="shell">
+<header class="nav"><a class="brand" href="#top"><span class="monogram" aria-hidden="true">ПР</span>Пахолчак Ростислав</a><nav class="nav-right" aria-label="Основна навігація"><a href="#reports">Лабораторні роботи ↗</a><span class="group">КН-41</span></nav></header>
+<main>
+<section class="hero" aria-labelledby="title"><div><div class="eyebrow">Пахолчак Ростислав Павлович · КН-41</div><h1 id="title">Веб-програмування.<br><span>Мій простір розробки.</span></h1><p class="intro">Лабораторні роботи Пахолчака Ростислава: верстка, інтерактивність і розробка вебзастосунків.</p><a class="hero-link" href="#reports">Переглянути роботи <span aria-hidden="true">↓</span></a></div><div class="visual" aria-hidden="true"><div class="visual-top">R. PAKHOLCHAK / WEB DEVELOPMENT</div><div class="code-mark">&lt;/&gt;</div><div class="visual-bottom"><div><strong>10</strong>лабораторних робіт</div><div>HTML → CSS → JS<br>Від основ до застосунку</div></div></div></section>
+<section class="catalog" id="reports" aria-labelledby="catalog-title"><div class="catalog-head"><div class="catalog-title"><h2 id="catalog-title">Лабораторні роботи</h2><span class="count" id="count" aria-live="polite">10 / 10</span></div><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Пошук за темою або номером…" aria-label="Пошук лабораторних робіт"></label></div><div class="filters" role="group" aria-label="Фільтр за технологією"><button class="filter" data-filter="all" aria-pressed="true">Усі роботи</button><button class="filter" data-filter="layout" aria-pressed="false">HTML / CSS</button><button class="filter" data-filter="js" aria-pressed="false">JavaScript</button><button class="filter" data-filter="apps" aria-pressed="false">Застосунки</button></div><div class="grid" id="grid"></div><p class="empty" id="empty" hidden>За цим запитом робіт не знайдено. Спробуйте іншу тему або виберіть «Усі роботи».</p><noscript><p>Для відображення каталогу ввімкніть JavaScript у браузері.</p></noscript></section>
+</main>
+<footer><div class="footer-inner"><strong>Пахолчак Ростислав · КН-41</strong><span>Веб-програмування / Лабораторні роботи</span><a href="#top">Нагору ↑</a></div></footer>
+</div>
+<script>
+'use strict';
+// Шляхи відносні до цього index.html. Розмістіть поруч папку lab.
+// За потреби змініть report і page на власні адреси звітів та сторінок.
+const labs = [
+{title:'Блог «Мої 3 найкращі міста світу»',desc:'Структура HTML-документа та базове оформлення сторінки блогу.',category:'layout',tag:'HTML · CSS',report:'lab/lab1/Report.md',page:'lab/lab1/index.html'},
+{title:'Акустична варта — моніторинг шуму',desc:'Адаптивна верстка, Flexbox і Grid. Робота з формами та таблицями.',category:'layout',tag:'HTML · CSS',report:'lab/lab2/Report.md',page:'lab/lab2/index.html'},
+{title:'Адаптивна верстка та SCSS',desc:'Підхід Mobile First, CSS Grid і можливості препроцесора SCSS.',category:'layout',tag:'CSS · SCSS',report:'lab/lab3/Report.md',page:'lab/lab3/index.html'},
+{title:'Цикли, функції та вирази в JavaScript',desc:'Основи програмування та робота з консоллю браузера DevTools.',category:'js',tag:'JavaScript',report:'lab/lab4/report/report.md',page:'lab/lab4/index.html'},
+{title:'Проєктування системи класів у JavaScript',desc:'Об’єктно-орієнтоване програмування: класи, наслідування та інкапсуляція.',category:'js',tag:'JavaScript · ООП',report:'lab/lab5/report/report.md',page:'lab/lab5/index.html'},
+{title:'Відображення та фільтрація сенсорів у DOM',desc:'Пошук елементів, фільтрація даних і динамічне оновлення інтерфейсу.',category:'js',tag:'JavaScript · DOM',report:'lab/lab6/report/report.md',page:'lab/lab6/index.html'},
+{title:'Завантаження даних із публічного API',desc:'REST API, fetch(), async/await та обробка помилок через try/catch.',category:'js',tag:'JavaScript · API',report:'lab/lab7/report/report.md',page:'lab/lab7/index.html'},
+{title:'Робота з даними з API на TypeScript',desc:'Типізація даних і взаємодія з REST API за допомогою TypeScript.',category:'apps',tag:'TypeScript',report:'lab/lab8/report/report.md',page:'lab/lab8/index.html'},
+{title:'Angular-застосунок «Todo list»',desc:'Компонентний підхід і створення простого застосунку для керування завданнями.',category:'apps',tag:'Angular',report:'lab/lab9/report/report.md',page:'lab/lab9/dist/acoustic-watch/browser/'},
+{title:'Серверний застосунок на Node.js та Express.js',desc:'Серверна частина вебзастосунку: маршрутизація та обробка HTTP-запитів.',category:'apps',tag:'Node.js · Express',report:'lab/lab10/report/report.md',page:'lab/lab10/index.html'}
+];
+const grid=document.getElementById('grid');
+const search=document.getElementById('search');
+let selected='all';
+function render(){
+ const query=search.value.trim().toLocaleLowerCase('uk');
+ grid.replaceChildren();
+ let visible=0;
+ labs.forEach((lab,index)=>{
+  const number=String(index+1).padStart(2,'0');
+  if(selected!=='all'&&lab.category!==selected)return;
+  if(query&&!`${number} ${index+1} ${lab.title} ${lab.desc} ${lab.tag}`.toLocaleLowerCase('uk').includes(query))return;
+  visible++;
+  const card=document.createElement('article');card.className='card';
+  const top=document.createElement('div');top.className='card-top';
+  const num=document.createElement('span');num.className='number';num.textContent=`ЛР / ${number}`;
+  const tag=document.createElement('span');tag.className='tag';tag.textContent=lab.tag;top.append(num,tag);
+  const title=document.createElement('h3');title.textContent=lab.title;
+  const desc=document.createElement('p');desc.textContent=lab.desc;
+  const actions=document.createElement('div');actions.className='actions';
+  const report=document.createElement('a');report.className='report';report.href=lab.report;report.textContent='Відкрити звіт ↗';report.setAttribute('aria-label',`Відкрити звіт лабораторної ${index+1}`);
+  const page=document.createElement('a');page.className='page';page.href=lab.page;page.textContent='Сторінка ↗';page.setAttribute('aria-label',`Переглянути сторінку лабораторної ${index+1}`);
+  for(const link of [report,page]){link.target='_blank';link.rel='noopener noreferrer';}
+  actions.append(report,page);card.append(top,title,desc,actions);grid.append(card);
+ });
+ document.getElementById('count').textContent=`${visible} / ${labs.length}`;
+ document.getElementById('empty').hidden=visible!==0;
+}
+document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{selected=button.dataset.filter;document.querySelectorAll('.filter').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));render();}));
+search.addEventListener('input',render);render();
+</script>
+</body>
+</html>
